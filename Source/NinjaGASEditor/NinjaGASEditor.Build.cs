@@ -19,9 +19,10 @@ public class NinjaGASEditor : ModuleRules
         PrivateDependencyModuleNames.AddRange(
             new []
             {
-	            "AssetTools",
+                "AssetDefinition",
                 "CoreUObject",
                 "Engine",
+                "EngineAssetDefinitions",
                 "GameProjectGeneration",
                 "Slate",
                 "SlateCore",
